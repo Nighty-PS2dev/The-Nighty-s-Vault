@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#11100f">
+  <meta name="description" content="The Nighty's Vault — proyectos, herramientas y juegos creados por Nighty.">
+  <title>The Nighty's Vault</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Pirata+One&family=Roboto+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="topline"></div>
+  <header class="masthead">
+    <a class="brand" href="#" aria-label="The Nighty's Vault, inicio">
+      <div class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 180 130" role="img">
+          <path d="M17 103h146l-15 13H36z" fill="currentColor"/>
+          <path d="M85 13 79 92 35 92 85 13zm8 17 8 62h44L93 30z" fill="currentColor"/>
+          <path d="M81 8 83 3l4 5-2 89h-5zM102 22l42-14-31 26zM34 87 7 66l38 13z" fill="currentColor"/>
+          <path d="M90 50 77 61l16 5 12-8z" fill="#171513"/>
+          <path d="M67 77h48v5H67zm-18 9h85v4H49z" stroke="#171513" stroke-width="2" fill="none"/>
+          <path d="M21 102q14-10 28 0t28 0 28 0 28 0 27 0" fill="none" stroke="#171513" stroke-width="3"/>
+          <path d="M88 8 91 1l3 7" fill="none" stroke="currentColor" stroke-width="3"/>
+        </svg>
+      </div>
+      <span class="brand-title">The Nighty's Vault</span>
+      <span class="brand-subtitle">UN ARCHIVO DE PROYECTOS INDEPENDIENTES</span>
+    </a>
+    <nav class="main-nav" aria-label="Navegación principal">
+      <a class="active" href="#vault">Explorar</a>
+      <a href="#about">Acerca de</a>
+      <a href="#footer">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="vault">
+      <div class="eyebrow"><span class="status-dot"></span> ARCHIVO ABIERTO <span class="eyebrow-line"></span> EDICIÓN 2026</div>
+      <h1>Bienvenido a <em>la bóveda.</em></h1>
+      <p class="intro">Juegos, herramientas y experimentos creados por Nighty.<br>Encontrá cada proyecto y descargalo desde su fuente oficial.</p>
+
+      <form class="search-panel" id="searchForm" role="search">
+        <label class="sr-only" for="searchInput">Buscar proyectos</label>
+        <span class="search-icon" aria-hidden="true">⌕</span>
+        <input id="searchInput" type="search" placeholder="Buscar en la bóveda..." autocomplete="off">
+        <button type="submit">BUSCAR</button>
+      </form>
+
+      <div class="filters" id="filters" aria-label="Filtrar proyectos">
+        <button class="filter active" data-filter="Todos">Todos <span id="countAll">0</span></button>
+        <button class="filter" data-filter="Juegos">Juegos</button>
+        <button class="filter" data-filter="Herramientas">Herramientas</button>
+        <button class="filter" data-filter="Mods">Mods</button>
+        <button class="filter" data-filter="En desarrollo">En desarrollo</button>
+      </div>
+    </section>
+
+    <section class="catalogue">
+      <div class="section-heading">
+        <div>
+          <div class="eyebrow small">COLECCIÓN PRINCIPAL</div>
+          <h2>Proyectos <span id="sectionCount" class="muted">(0)</span></h2>
+        </div>
+        <div class="sort-wrap">
+          <label for="sortSelect">ORDENAR</label>
+          <select id="sortSelect">
+            <option value="featured">Destacados</option>
+            <option value="az">Nombre A–Z</option>
+            <option value="newest">Más recientes</option>
+          </select>
+        </div>
+      </div>
+      <div id="projectGrid" class="project-grid" aria-live="polite"></div>
+      <div id="emptyState" class="empty-state" hidden>
+        <div class="empty-icon">⌕</div>
+        <h3>No encontramos ese proyecto</h3>
+        <p>Probá con otro nombre o cambiá el filtro.</p>
+        <button class="text-button" id="clearSearch">Limpiar búsqueda</button>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="about-symbol">✦</div>
+      <div>
+        <div class="eyebrow small">SOBRE ESTE SITIO</div>
+        <h2>Un lugar para mis creaciones.</h2>
+        <p>The Nighty's Vault reúne mis proyectos en un solo lugar. Cada botón de descarga debe dirigir a una publicación o repositorio oficial, para que puedas obtener los archivos desde su origen.</p>
+      </div>
+      <a class="about-link" href="mailto:contacto@tusitio.com">CONTACTO ↗</a>
+    </section>
+  </main>
+
+  <footer id="footer">
+    <div class="footer-brand">THE NIGHTY'S VAULT <span>© 2026</span></div>
+    <p>Hecho por Nighty · Descargas desde fuentes oficiales.</p>
+    <a href="#vault">VOLVER ARRIBA ↑</a>
+  </footer>
+
+  <script src="projects.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
