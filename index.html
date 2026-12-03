@@ -32,7 +32,7 @@
     <nav class="main-nav" aria-label="Navegación principal">
       <a class="active" href="#vault">Explorar</a>
       <a href="#about">Acerca de</a>
-      <a href="#contact">Contacto</a>
+      <a href="#footer">Contacto</a>
     </nav>
   </header>
 
@@ -82,52 +82,6 @@
       </div>
     </section>
 
-    <section class="contact-section" id="contact">
-      <div class="contact-heading">
-        <div class="eyebrow small">BUZÓN DE LA BÓVEDA</div>
-        <h2>Contactá con Nighty.</h2>
-        <p>¿Encontraste un error, tenés una consulta o querés proponer una colaboración? Enviame un mensaje.</p>
-      </div>
-      <form class="contact-form" id="contactForm">
-        <div class="contact-fields">
-          <div class="field-group">
-            <label for="contactName">TU NOMBRE</label>
-            <input id="contactName" name="name" type="text" maxlength="80" placeholder="Cómo te llamás" required>
-          </div>
-          <div class="field-group">
-            <label for="contactEmail">TU CORREO</label>
-            <input id="contactEmail" name="email" type="email" maxlength="120" placeholder="tunombre@ejemplo.com" required>
-          </div>
-        </div>
-        <div class="field-group">
-          <label for="contactSubject">ASUNTO</label>
-          <select id="contactSubject" name="subject" required>
-            <option value="" disabled selected>Seleccioná un asunto</option>
-            <option>Consulta sobre un proyecto</option>
-            <option>Reportar un error o enlace roto</option>
-            <option>Sugerencia</option>
-            <option>Colaboración</option>
-            <option>Otro</option>
-          </select>
-        </div>
-        <div class="field-group">
-          <label for="contactMessage">MENSAJE</label>
-          <textarea id="contactMessage" name="message" rows="6" maxlength="3000" placeholder="Escribí tu mensaje aquí..." required></textarea>
-        </div>
-        <input type="hidden" name="_subject" value="Nuevo mensaje desde The Nighty's Vault">
-        <input type="hidden" name="_template" value="table">
-        <div class="honeypot" aria-hidden="true">
-          <label for="contactWebsite">Dejá este campo vacío</label>
-          <input id="contactWebsite" type="text" name="_honey" tabindex="-1" autocomplete="off">
-        </div>
-        <div class="contact-submit-row">
-          <p class="privacy-note">Tus datos se usarán únicamente para responder tu mensaje.</p>
-          <button class="download-btn contact-submit" id="contactSubmit" type="submit">ENVIAR MENSAJE ↗</button>
-        </div>
-        <p class="form-status" id="contactStatus" role="status" aria-live="polite"></p>
-      </form>
-    </section>
-
     <section class="about" id="about">
       <div class="about-symbol">✦</div>
       <div>
@@ -135,7 +89,7 @@
         <h2>Un lugar para mis creaciones.</h2>
         <p>The Nighty's Vault reúne mis proyectos en un solo lugar. Cada botón de descarga debe dirigir a una publicación o repositorio oficial, para que puedas obtener los archivos desde su origen.</p>
       </div>
-      <a class="about-link" href="#contact">IR A CONTACTO ↗</a>
+      <a class="about-link" href="mailto:contacto@tusitio.com">CONTACTO ↗</a>
     </section>
   </main>
 

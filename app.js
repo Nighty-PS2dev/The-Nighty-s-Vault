@@ -74,40 +74,5 @@
     filters.querySelectorAll(".filter").forEach(item => item.classList.toggle("active", item.dataset.filter === "Todos"));
     render();
   });
-
-  // Formulario de contacto: FormSubmit entrega los mensajes al correo del creador.
-  const contactForm = document.getElementById("contactForm");
-  const contactStatus = document.getElementById("contactStatus");
-  const contactSubmit = document.getElementById("contactSubmit");
-  contactForm.addEventListener("submit", async event => {
-    event.preventDefault();
-    contactStatus.textContent = "Enviando tu mensaje...";
-    contactStatus.classList.remove("error");
-    contactSubmit.disabled = true;
-    contactSubmit.textContent = "ENVIANDO...";
-
-    try {
-      const formData = new FormData(contactForm);
-      const payload = Object.fromEntries(formData.entries());
-      const response = await fetch("https://formsubmit.co/ajax/sirnightbear200@outlook.com.ar", {
-        method: "POST",
-        headers: { "Content-Type": "application/json", "Accept": "application/json" },
-        body: JSON.stringify(payload)
-      });
-      const result = await response.json();
-      if (!response.ok || result.success === "false" || result.success === false) {
-        throw new Error(result.message || "No se pudo enviar el mensaje.");
-      }
-      contactForm.reset();
-      contactStatus.textContent = "¡Mensaje enviado! Gracias por comunicarte con The Nighty's Vault.";
-    } catch (error) {
-      contactStatus.textContent = "No pudimos enviar el mensaje. Revisá tu conexión e intentá nuevamente.";
-      contactStatus.classList.add("error");
-    } finally {
-      contactSubmit.disabled = false;
-      contactSubmit.textContent = "ENVIAR MENSAJE ↗";
-    }
-  });
-
   render();
 })();

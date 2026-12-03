@@ -97,28 +97,3 @@ footer a { color: var(--muted); text-decoration: none; }
   .sort-wrap { align-self: flex-end; }
   footer { flex-direction: column; align-items: flex-start; }
 }
-
-/* Contacto */
-.contact-section { max-width: 850px; margin: 0 auto 76px; padding: 35px; border: 1px solid var(--line); background: linear-gradient(145deg,#1d1a16,#141210); }
-.contact-heading { text-align: center; max-width: 600px; margin: 0 auto 27px; }
-.contact-heading .eyebrow { justify-content: center; }
-.contact-heading h2 { font-size: 35px; }
-.contact-heading p { color: var(--muted); font-size: 12px; line-height: 1.8; }
-.contact-form { display: flex; flex-direction: column; gap: 17px; }
-.contact-fields { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
-.field-group { display: flex; flex-direction: column; gap: 8px; }
-.field-group label { color: var(--gold); font: 9px 'Roboto Mono', monospace; letter-spacing: 1.3px; }
-.field-group input, .field-group select, .field-group textarea { width: 100%; border: 1px solid var(--line); border-radius: 0; outline: 0; background: #0e0d0b; color: var(--text); padding: 13px 14px; font: 12px Inter, sans-serif; }
-.field-group input:focus, .field-group select:focus, .field-group textarea:focus { border-color: #987347; box-shadow: 0 0 0 2px #c69a5c18; }
-.field-group input::placeholder, .field-group textarea::placeholder { color: #71695f; }
-.field-group select { color-scheme: dark; }
-.field-group textarea { resize: vertical; min-height: 130px; line-height: 1.6; }
-.contact-submit-row { display: flex; align-items: center; justify-content: space-between; gap: 15px; }
-.privacy-note { color: #82796e; font-size: 10px; line-height: 1.6; margin: 0; }
-.contact-submit { font-size: 10px; white-space: nowrap; }
-.contact-submit:disabled { opacity: .55; cursor: wait; transform: none; }
-.form-status { min-height: 18px; margin: 0; font-size: 11px; line-height: 1.6; color: var(--gold2); }
-.form-status.error { color: #e28e80; }
-.honeypot { position: absolute !important; left: -10000px !important; width: 1px !important; height: 1px !important; overflow: hidden !important; }
-@media (max-width: 760px) { .contact-section { margin: 0 18px 55px; padding: 25px 20px; } }
-@media (max-width: 500px) { .contact-fields { grid-template-columns: 1fr; } .contact-submit-row { align-items: flex-start; flex-direction: column; } .contact-submit { width: 100%; } }
