@@ -97,7 +97,7 @@ window.VAULT_PROJECTS = [
   {
     id: "jeitwo",
     name: "Jeitwo",
-    category: "Herramientas",
+    category: "Juegos",
     version: "1.03",
     platform: "Nokia, Sony Ericsson, Samsung, etc",
     symbol: "JC",
