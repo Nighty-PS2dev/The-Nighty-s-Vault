@@ -98,10 +98,10 @@ window.VAULT_PROJECTS = [
     id: "jeitwo",
     name: "Jeitwo",
     category: "Juegos",
-    version: "1.03",
+    version: "1.031",
     platform: "Nokia, Sony Ericsson, Samsung, etc",
     symbol: "JC",
     description: "Jeitwo es un juego de supervivencia en un mundo post apocaliptico donde manejas a dos personajes, el juego esta disponible para jugarse en emulador de dispositivos java o en dispositivos celulares que manejen esos juegos de forma nativa",
-    officialUrl: "https://gofile.io/d/yEEpY6Hd"
+    officialUrl: "https://gofile.io/d/I1XbWQrV"
   },
 ];
