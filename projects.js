@@ -68,7 +68,7 @@ window.VAULT_PROJECTS = [
     id: "DEADFALL",
     name: "DEADFALL",
     category: "Juegos",
-    version: "1.0",
+    version: "a0.1.3",
     platform: "Windows",
     symbol: "DF",
     description: "DEADFALL es un juego fangame de doom donde debes matar a todos los zombis que se te crucen",
@@ -93,5 +93,15 @@ window.VAULT_PROJECTS = [
     symbol: "NC",
     description: "NoctuxCalc es una calculadora programada en Rust, y primer programa de mi Suite Noctux",
     officialUrl: "https://gofile.io/d/222c0cdd-3685-43f9-8774-71bc49db4e91"
+  },
+  {
+    id: "jeitwo",
+    name: "Jeitwo",
+    category: "Herramientas",
+    version: "1.0",
+    platform: "Android ARM64",
+    symbol: "JC",
+    description: "Jeitwo es un juego de supervivencia en un mundo post apocaliptico donde manejas a dos personajes, el juego esta disponible para jugarse en emulador de dispositivos java o en dispositivos celulares que manejen esos juegos de forma nativa",
+    officialUrl: "https://gofile.io/d/yEEpY6Hd"
   },
 ];
