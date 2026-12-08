@@ -104,4 +104,14 @@ window.VAULT_PROJECTS = [
     description: "Jeitwo es un juego de supervivencia en un mundo post apocaliptico donde manejas a dos personajes, el juego esta disponible para jugarse en emulador de dispositivos java o en dispositivos celulares que manejen esos juegos de forma nativa",
     officialUrl: "https://gofile.io/d/I1XbWQrV"
   },
+  {
+    id: "pigeoncraftpcport",
+    name: "PigeonCraft PC Port",
+    category: "Juegos",
+    version: "1.0c",
+    platform: "Windows",
+    symbol: "PC",
+    description: "PigeonCraft es un port de pc de la version no oficial de android del Minecraft 2D creado por Notch. Con algunas pequeñas Mejoras como F3 o mundos infinitos",
+    officialUrl: "https://www.mediafire.com/file/tr24dipqkacakve/PigeonCraft-Desktop-1.0c.jar/file"
+  },
 ];
